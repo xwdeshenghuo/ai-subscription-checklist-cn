@@ -20,6 +20,21 @@ ChatGPT Plus / Claude Pro / Gemini Advanced / Grok SuperGrok / Perplexity Pro，
 本站由清单维护者运营，含自营购买入口，成交可能带来收益。
 <!-- /shuka:quote -->
 
+## 订阅排障笔记
+
+<!-- guide:2026-12-18 -->
+### ChatGPT 付款提示 Card declined，先看哪条信息？
+
+看到 Your card was declined，只能确定这次付款没有通过。先记下完整英文提示和时间，别急着连续提交。下一步可以按这三个问题排查。
+
+1. 提示里有没有更具体的原因？例如 Insufficient funds，先核对可用余额、预授权占用和结算总额。遇到 Billing address mismatch，检查城市、邮编等是否与发卡行登记的真实账单地址一致。两种情况的排查方向不同。
+2. 银行有没有发来验证请求？看到 Authentication required 或 3DS 时，先在银行官方应用里核对商户和金额。只处理自己刚发起的交易，不要向他人提供验证码。
+3. 仍然只有笼统的拒付提示？向发卡行核实对应时间的交易记录、线上支付权限和限额。若银行查不到这笔交易，可向订阅平台官方支持提供报错原文和时间。截图先遮住卡号和个人资料。
+
+例如，余额充足却显示 Billing address mismatch，优先核对账单地址。单纯增加余额解决不了地址不匹配的问题。
+
+[查看数卡星球的完整工具或指南](https://shukaplanet.com/guide/error-codes/?utm_source=github&utm_medium=referral&utm_campaign=daily&utm_content=2026-12-18) · 2026-12-18 · 本文由 AI 辅助创作，数卡星球由本仓库维护者运营，含自营商品。
+
 ## 下单前清单
 
 - [ ] 先查当日价：同一商品不同店铺价差常达 ¥20–60，别按昨天的价下单
