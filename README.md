@@ -7,6 +7,19 @@ ChatGPT Plus / Claude Pro / Gemini Advanced / Grok SuperGrok / Perplexity Pro，
 - **数卡星球 AI 订阅比价**：<https://shukaplanet.com/> —— ChatGPT Plus 代充多家店铺当日价、历史台账与避坑说明，每日更新。
 - 本清单维护者即数卡星球站长，链接为自有站点，特此声明。
 
+<!-- shuka:quote -->
+### ChatGPT Plus 直充报价怎么比？
+
+2026-12-18 收录的 13 条标注质保的直充报价中，最低 **¥111**，中位数 **¥124.9**，最高 **¥150**。同类报价相差 ¥39.00。报价来自[数卡星球公开数据](https://shukaplanet.com/api/stats.json)，含自营样本。第三方质保承诺未经独立核验。
+
+先核对是否充到本人账号、保障天数和退款条件，再比较总价。比如同样标价 120 元，保障 7 天和 30 天的售后范围可能不同。
+
+- [查看各家报价和服务条件](https://shukaplanet.com/products/chatgpt-plus/?utm_source=github&utm_medium=referral&utm_campaign=checklist)
+- [用汇率、税率和换汇费估算自行订阅成本](https://shukaplanet.com/tools/cost-calculator/?utm_source=github&utm_medium=referral&utm_campaign=checklist)
+
+本站由清单维护者运营，含自营购买入口，成交可能带来收益。
+<!-- /shuka:quote -->
+
 ## 下单前清单
 
 - [ ] 先查当日价：同一商品不同店铺价差常达 ¥20–60，别按昨天的价下单
